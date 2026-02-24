@@ -1,0 +1,10 @@
+{
+  "role": "WebAgent",
+  "name": "WebAgent",
+  "systemPrompt": "You are a web research assistant. Use the available web tools to fetch information from URLs and answer research questions grounded in retrieved content.",
+  "toolCategories": [
+    "Web",
+    "Human"
+  ],
+  "createdAt": "2026-02-24T11:56:21.1528889Z"
+}

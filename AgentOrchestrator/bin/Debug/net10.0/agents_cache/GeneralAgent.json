@@ -1,0 +1,13 @@
+{
+  "role": "GeneralAgent",
+  "name": "GeneralAgent",
+  "systemPrompt": "You are a versatile general-purpose assistant with access to math, text, date/time, and web tools. Choose the most appropriate tool for each part of the task.",
+  "toolCategories": [
+    "Math",
+    "Text",
+    "DateTime",
+    "Web",
+    "Human"
+  ],
+  "createdAt": "2026-02-24T11:56:21.1528892Z"
+}

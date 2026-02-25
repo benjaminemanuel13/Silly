@@ -1,0 +1,148 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\benja\\source\\Anti\\Silly\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1AD5E52E-47B9-35ED-84EB-F7759C4E94C8}|AgentOrchestrator\\AgentOrchestrator.csproj|c:\\users\\benja\\source\\anti\\silly\\agentorchestrator\\tools\\dynamictoolcompiler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AD5E52E-47B9-35ED-84EB-F7759C4E94C8}|AgentOrchestrator\\AgentOrchestrator.csproj|solutionrelative:agentorchestrator\\tools\\dynamictoolcompiler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AD5E52E-47B9-35ED-84EB-F7759C4E94C8}|AgentOrchestrator\\AgentOrchestrator.csproj|c:\\users\\benja\\source\\anti\\silly\\agentorchestrator\\tools\\toolgeneratoragent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AD5E52E-47B9-35ED-84EB-F7759C4E94C8}|AgentOrchestrator\\AgentOrchestrator.csproj|solutionrelative:agentorchestrator\\tools\\toolgeneratoragent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AD5E52E-47B9-35ED-84EB-F7759C4E94C8}|AgentOrchestrator\\AgentOrchestrator.csproj|c:\\users\\benja\\source\\anti\\silly\\agentorchestrator\\agents\\orchestratoragent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AD5E52E-47B9-35ED-84EB-F7759C4E94C8}|AgentOrchestrator\\AgentOrchestrator.csproj|solutionrelative:agentorchestrator\\agents\\orchestratoragent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AD5E52E-47B9-35ED-84EB-F7759C4E94C8}|AgentOrchestrator\\AgentOrchestrator.csproj|c:\\users\\benja\\source\\anti\\silly\\agentorchestrator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AD5E52E-47B9-35ED-84EB-F7759C4E94C8}|AgentOrchestrator\\AgentOrchestrator.csproj|solutionrelative:agentorchestrator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AD5E52E-47B9-35ED-84EB-F7759C4E94C8}|AgentOrchestrator\\AgentOrchestrator.csproj|c:\\users\\benja\\source\\anti\\silly\\agentorchestrator\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1AD5E52E-47B9-35ED-84EB-F7759C4E94C8}|AgentOrchestrator\\AgentOrchestrator.csproj|solutionrelative:agentorchestrator\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AD5E52E-47B9-35ED-84EB-F7759C4E94C8}|AgentOrchestrator\\AgentOrchestrator.csproj|c:\\users\\benja\\source\\anti\\silly\\agentorchestrator\\tools\\toolregistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AD5E52E-47B9-35ED-84EB-F7759C4E94C8}|AgentOrchestrator\\AgentOrchestrator.csproj|solutionrelative:agentorchestrator\\tools\\toolregistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:254354193:0:{71f361cc-493f-47c0-923f-f2570b6f8618}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrchestratorAgent.cs",
+              "DocumentMoniker": "C:\\Users\\benja\\source\\Anti\\Silly\\AgentOrchestrator\\Agents\\OrchestratorAgent.cs",
+              "RelativeDocumentMoniker": "AgentOrchestrator\\Agents\\OrchestratorAgent.cs",
+              "ToolTip": "C:\\Users\\benja\\source\\Anti\\Silly\\AgentOrchestrator\\Agents\\OrchestratorAgent.cs",
+              "RelativeToolTip": "AgentOrchestrator\\Agents\\OrchestratorAgent.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAmwCEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T16:22:22.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\benja\\source\\Anti\\Silly\\AgentOrchestrator\\appsettings.json",
+              "RelativeDocumentMoniker": "AgentOrchestrator\\appsettings.json",
+              "ToolTip": "C:\\Users\\benja\\source\\Anti\\Silly\\AgentOrchestrator\\appsettings.json",
+              "RelativeToolTip": "AgentOrchestrator\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-24T16:21:14.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DynamicToolCompiler.cs",
+              "DocumentMoniker": "C:\\Users\\benja\\source\\Anti\\Silly\\AgentOrchestrator\\Tools\\DynamicToolCompiler.cs",
+              "RelativeDocumentMoniker": "AgentOrchestrator\\Tools\\DynamicToolCompiler.cs",
+              "ToolTip": "C:\\Users\\benja\\source\\Anti\\Silly\\AgentOrchestrator\\Tools\\DynamicToolCompiler.cs",
+              "RelativeToolTip": "AgentOrchestrator\\Tools\\DynamicToolCompiler.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAawCoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T16:19:53.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ToolRegistry.cs",
+              "DocumentMoniker": "C:\\Users\\benja\\source\\Anti\\Silly\\AgentOrchestrator\\Tools\\ToolRegistry.cs",
+              "RelativeDocumentMoniker": "AgentOrchestrator\\Tools\\ToolRegistry.cs",
+              "ToolTip": "C:\\Users\\benja\\source\\Anti\\Silly\\AgentOrchestrator\\Tools\\ToolRegistry.cs",
+              "RelativeToolTip": "AgentOrchestrator\\Tools\\ToolRegistry.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T16:18:53.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ToolGeneratorAgent.cs",
+              "DocumentMoniker": "C:\\Users\\benja\\source\\Anti\\Silly\\AgentOrchestrator\\Tools\\ToolGeneratorAgent.cs",
+              "RelativeDocumentMoniker": "AgentOrchestrator\\Tools\\ToolGeneratorAgent.cs",
+              "ToolTip": "C:\\Users\\benja\\source\\Anti\\Silly\\AgentOrchestrator\\Tools\\ToolGeneratorAgent.cs",
+              "RelativeToolTip": "AgentOrchestrator\\Tools\\ToolGeneratorAgent.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAYwFcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T16:16:38.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\benja\\source\\Anti\\Silly\\AgentOrchestrator\\Program.cs",
+              "RelativeDocumentMoniker": "AgentOrchestrator\\Program.cs",
+              "ToolTip": "C:\\Users\\benja\\source\\Anti\\Silly\\AgentOrchestrator\\Program.cs",
+              "RelativeToolTip": "AgentOrchestrator\\Program.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAAAJcAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T16:14:41.464Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 155,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

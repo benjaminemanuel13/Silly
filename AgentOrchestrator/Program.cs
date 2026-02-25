@@ -75,8 +75,12 @@ var agentStore = new AgentDefinitionStore(agentsCacheDir);
 // 6. AgentGeneratorAgent — LLM designs new agents when role is unknown
 var agentGenerator = new AgentGeneratorAgent(chatClient, agentStore, toolGenerator);
 
-// 7. AgentFactory + OrchestratorAgent
-var agentFactory = new AgentFactory(toolRegistry, chatClient, agentStore, agentGenerator);
+// 7. ToolAdequacyChecker — LLM-based check that an agent's tools cover the task
+var adequacyChecker = new ToolAdequacyChecker(chatClient);
+
+// 8. AgentFactory + OrchestratorAgent
+var agentFactory = new AgentFactory(toolRegistry, chatClient, agentStore, agentGenerator,
+                                    adequacyChecker, toolGenerator);
 var orchestrator = new OrchestratorAgent(chatClient, agentFactory, toolRegistry);
 
 // ── Main console loop ────────────────────────────────────────────────────────

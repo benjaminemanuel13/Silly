@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "eTQLFBFF9Zw=",
+  "dgSpecHash": "7X3jkhd3L3M=",
   "success": true,
   "projectFilePath": "C:\\Users\\benja\\source\\Anti\\Silly\\AgentOrchestrator\\AgentOrchestrator.csproj",
   "expectedPackageFiles": [
@@ -30,5 +30,15 @@
     "C:\\Users\\benja\\.nuget\\packages\\system.memory.data\\8.0.1\\system.memory.data.8.0.1.nupkg.sha512",
     "C:\\Users\\benja\\.nuget\\packages\\system.numerics.tensors\\10.0.3\\system.numerics.tensors.10.0.3.nupkg.sha512"
   ],
-  "logs": []
+  "logs": [
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "message": "Error occurred while getting package vulnerability data: Unable to load the service index for source https://api.nuget.org/v3/index.json.",
+      "projectPath": "C:\\Users\\benja\\source\\Anti\\Silly\\AgentOrchestrator\\AgentOrchestrator.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\benja\\source\\Anti\\Silly\\AgentOrchestrator\\AgentOrchestrator.csproj",
+      "targetGraphs": []
+    }
+  ]
 }

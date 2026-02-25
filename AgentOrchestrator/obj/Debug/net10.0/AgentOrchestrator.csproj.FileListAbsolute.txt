@@ -4,7 +4,6 @@ C:\Users\benja\source\Anti\Silly\AgentOrchestrator\obj\Debug\net10.0\AgentOrches
 C:\Users\benja\source\Anti\Silly\AgentOrchestrator\obj\Debug\net10.0\AgentOrchestrator.AssemblyInfo.cs
 C:\Users\benja\source\Anti\Silly\AgentOrchestrator\obj\Debug\net10.0\AgentOrchestrator.csproj.CoreCompileInputs.cache
 C:\Users\benja\source\Anti\Silly\AgentOrchestrator\bin\Debug\net10.0\appsettings.json
-C:\Users\benja\source\Anti\Silly\AgentOrchestrator\bin\Debug\net10.0\AgentOrchestrator.exe
 C:\Users\benja\source\Anti\Silly\AgentOrchestrator\bin\Debug\net10.0\AgentOrchestrator.deps.json
 C:\Users\benja\source\Anti\Silly\AgentOrchestrator\bin\Debug\net10.0\AgentOrchestrator.runtimeconfig.json
 C:\Users\benja\source\Anti\Silly\AgentOrchestrator\bin\Debug\net10.0\AgentOrchestrator.dll
@@ -65,3 +64,5 @@ C:\Users\benja\source\Anti\Silly\AgentOrchestrator\bin\Debug\net10.0\ru\Microsof
 C:\Users\benja\source\Anti\Silly\AgentOrchestrator\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
 C:\Users\benja\source\Anti\Silly\AgentOrchestrator\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
 C:\Users\benja\source\Anti\Silly\AgentOrchestrator\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+c:\Users\benja\source\Anti\Silly\AgentOrchestrator\obj\Debug\net10.0\AgentOrchestrator.sourcelink.json
+C:\Users\benja\source\Anti\Silly\AgentOrchestrator\bin\Debug\net10.0\AgentOrchestrator.exe

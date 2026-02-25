@@ -15,17 +15,23 @@ public class AgentFactory
     private readonly IChatClient _chatClient;
     private readonly AgentDefinitionStore _store;
     private readonly AgentGeneratorAgent _agentGenerator;
+    private readonly ToolAdequacyChecker _adequacyChecker;
+    private readonly ToolGeneratorAgent _toolGenerator;
 
     public AgentFactory(
         ToolRegistry toolRegistry,
         IChatClient chatClient,
         AgentDefinitionStore store,
-        AgentGeneratorAgent agentGenerator)
+        AgentGeneratorAgent agentGenerator,
+        ToolAdequacyChecker adequacyChecker,
+        ToolGeneratorAgent toolGenerator)
     {
-        _toolRegistry   = toolRegistry;
-        _chatClient     = chatClient;
-        _store          = store;
-        _agentGenerator = agentGenerator;
+        _toolRegistry    = toolRegistry;
+        _chatClient      = chatClient;
+        _store           = store;
+        _agentGenerator  = agentGenerator;
+        _adequacyChecker = adequacyChecker;
+        _toolGenerator   = toolGenerator;
     }
 
     /// <summary>
@@ -70,6 +76,39 @@ public class AgentFactory
         foreach (var ht in humanTools)
             if (tools.All(t => t.Name != ht.Name))
                 tools.Add(ht);
+
+        // ── Tool adequacy check ───────────────────────────────────────────────
+        // Ask the LLM whether the current tool set can actually complete the
+        // task. Generate any missing categories on the fly.
+        OrchestratorLogger.Phase("Tool Adequacy Check");
+        var missingCategories = await _adequacyChecker.GetMissingCategoriesAsync(
+            taskDescription,
+            tools.Select(t => t.Name),
+            _toolRegistry.Categories,
+            ct);
+
+        foreach (var cat in missingCategories)
+        {
+            OrchestratorLogger.Info("AgentFactory",
+                $"Generating missing tool category '{cat}'...");
+            var ok = await _toolGenerator.GenerateAndRegisterAsync($"{cat}Agent", taskDescription, ct);
+            if (ok)
+            {
+                // Pull the freshly registered tools into our list
+                var newTools = _toolRegistry.GetToolsForCategory(cat);
+                foreach (var nt in newTools)
+                    if (tools.All(t => t.Name != nt.Name))
+                        tools.Add(nt);
+
+                OrchestratorLogger.Success("AgentFactory",
+                    $"✔ Added {newTools.Count} tool(s) from new category '{cat}'.");
+            }
+            else
+            {
+                OrchestratorLogger.Warn("AgentFactory",
+                    $"Tool generation for '{cat}' failed — continuing without it.");
+            }
+        }
 
         OrchestratorLogger.Info("AgentFactory",
             $"Created '{def.Name}' with {tools.Count} tool(s): {string.Join(", ", tools.Select(t => t.Name))}");

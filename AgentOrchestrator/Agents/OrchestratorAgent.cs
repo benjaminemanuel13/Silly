@@ -42,8 +42,14 @@ public class OrchestratorAgent
 
         if (plan.Count == 0)
         {
-            OrchestratorLogger.Info("Orchestrator", "No sub-agents needed — answering directly.");
-            return await AnswerDirectlyAsync(userRequest, ct);
+            // The planner couldn't pick a known agent — derive a specific new
+            // role and let AgentFactory+AgentGeneratorAgent build it on demand.
+            OrchestratorLogger.Info("Orchestrator",
+                "Planner returned empty plan — deriving a bespoke agent role...");
+            var newRole = await DeriveRoleAsync(userRequest, ct);
+            OrchestratorLogger.Info("Orchestrator",
+                $"Derived role: '{newRole}' — will be generated if not already known.");
+            plan = [new AgentPlanStep(newRole, userRequest)];
         }
 
         OrchestratorLogger.Info("Orchestrator", $"Plan: {plan.Count} step(s):");
@@ -110,11 +116,14 @@ public class OrchestratorAgent
             new(ChatRole.System,
                 $"You are an orchestration planner. Decide which specialised sub-agents are needed.\n\n" +
                 $"Known agents: {knownRoles}\n\n" +
-                "You may also invent NEW role names (e.g. 'FileAgent', 'CryptoAgent') — they will be " +
-                "created automatically. Only invent a new role if truly none of the existing ones fit.\n\n" +
+                "You may invent NEW role names (e.g. 'FileAgent', 'CryptoAgent') — they will be created " +
+                "automatically. Prefer new specific roles over the generic GeneralAgent when the task has " +
+                "a clear domain (crypto, file system, email, etc.).\n\n" +
+                "IMPORTANT: You MUST always include at least one agent for any genuine user request. " +
+                "Only return [] for completely empty input or for meta-questions about the orchestrator itself.\n\n" +
                 "Respond with ONLY a valid JSON array where each element has:\n" +
                 "  { \"agentRole\": \"<role>\", \"task\": \"<specific task>\" }\n\n" +
-                "Return [] if the request needs no sub-agents (simple direct answer). No markdown, raw JSON only."),
+                "No markdown, raw JSON only."),
             new(ChatRole.User, userRequest),
         };
 
@@ -204,6 +213,37 @@ public class OrchestratorAgent
         };
         var response = await _chatClient.GetResponseAsync(messages, cancellationToken: ct);
         return response.Text ?? string.Empty;
+    }
+
+    /// <summary>
+    /// When the planner returns an empty plan, ask the LLM to name a suitable
+    /// new PascalCase agent role for this request. The returned role will be
+    /// unknown to the factory, which will trigger AgentGeneratorAgent to build
+    /// a bespoke agent.
+    /// </summary>
+    private async Task<string> DeriveRoleAsync(string userRequest, CancellationToken ct)
+    {
+        var messages = new List<ChatMessage>
+        {
+            new(ChatRole.System,
+                "You name AI agent roles. Given a user request, return a single PascalCase role name " +
+                "ending in 'Agent' that describes the specialist needed (e.g. 'CryptoAgent', 'FileAgent', " +
+                "'EmailAgent', 'WeatherAgent'). " +
+                "Return ONLY the role name — no explanation, no punctuation."),
+            new(ChatRole.User, userRequest),
+        };
+
+        var response = await _chatClient.GetResponseAsync(messages, cancellationToken: ct);
+        var role = response.Text?.Trim().Trim('"', '\'', '`') ?? string.Empty;
+
+        // Ensure it ends in Agent and has no spaces
+        if (string.IsNullOrWhiteSpace(role) || role.Contains(' '))
+            role = "SpecialistAgent";
+        if (!role.EndsWith("Agent", StringComparison.OrdinalIgnoreCase))
+            role += "Agent";
+
+        // Capitalise first letter
+        return char.ToUpper(role[0]) + role[1..];
     }
 
     private async Task<string> SynthesiseAsync(
